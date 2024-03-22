@@ -52,3 +52,5 @@ TBD Sprint 2
 
 1. [REST API Documentation Templates](https://github.com/jamescooke/restapidocs)
 2. [Example to create beautiful REST API docs in Markdown](https://gist.github.com/azagniotov/a4b16faf0febd12efbc6c3d7370383a6)
+3. [Auth0 Authentication API](https://auth0.com/docs/api/authentication)
+4. [HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
