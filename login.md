@@ -2,31 +2,40 @@
 
 Used to collect a Token for a registered User.
 
-**URL** : `/api/login/`
+**URL** : `/v1/login`
 
 **Method** : `POST`
 
 **Auth required** : NO
 
-**Data constraints**
+## Parameters
+
+| name        |  type     | description            |
+|-------------|-----------|------------------------|
+| `email`     |  required | Valid email address    |
+| `password`  |  required | Password in plain text |
+
+## Responses
+
+| http code | content-type              | response                                                                              |
+|-----------|---------------------------|---------------------------------------------------------------------------------------|
+| `200`     | `application/json`        | `{"token": "93144b288eb1fdccbe46d6fc0f241a51766ecd3d"}`                               |
+| `400`     | `application/json`        | `{"error": "invalid_request", "error_description": "missing username parameter"}`     |
+| `401`     | `application/json`        | `{"error": "invalid_user_password", "error_description": "Wrong email or password."}` |
+
+
+## Request example
 
 ```json
 {
-    "username": "[valid email address]",
-    "password": "[password in plain text]"
-}
-```
-
-**Data example**
-
-```json
-{
-    "username": "iloveauth@example.com",
+    "email": "johnsmith@sa.gov.au",
     "password": "abcd1234"
 }
 ```
 
-## Success Response
+## Response example
+
+### Success Response
 
 **Code** : `200 OK`
 
@@ -38,18 +47,30 @@ Used to collect a Token for a registered User.
 }
 ```
 
-## Error Response
+### Error Response
 
-**Condition** : If 'username' and 'password' combination is wrong.
+#### Missing parameter or in wrong format
 
-**Code** : `400 BAD REQUEST`
+**Code** : `400 Bad Request`
 
 **Content** :
 
 ```json
 {
-    "non_field_errors": [
-        "Unable to login with provided credentials."
-    ]
+  "error": "invalid_request", 
+  "error_description": "missing password parameter."
+}
+```
+
+#### If 'username' and 'password' combination is wrong
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+  "error": "invalid_user_password", 
+  "error_description": "Wrong email or password."
 }
 ```
