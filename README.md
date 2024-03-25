@@ -10,7 +10,7 @@ Where full URLs are provided in responses they will be rendered as if service is
 
 This is an open endpoints require no Authentication.
 
-* [Login](login.md) : `POST /v1/login`
+~~* [Login](login.md) : `POST /v1/login`~~ considering using `/v1/auth/login`, `/v1/auth/logout` and `/v1/auth/refresh`, let me play with it first.
 
 All other endpoints are closed and require a valid Token to be included in the header of the request. A Token can be
 acquired from the Login view above.
