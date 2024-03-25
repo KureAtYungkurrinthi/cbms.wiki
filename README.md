@@ -20,10 +20,10 @@ acquired from the Login view above.
 Endpoints for viewing and manipulating the Accounts that the Authenticated User has permissions to access.
 
 * [Get list of users](users/get.md) : `GET /v1/users`
-* [Get a user by ID](users/userId/get.md) : `GET /v1/users/:userId`
+* [Get a user by ID](users/userId/get.md) : `GET /v1/users/:id`
 * [Create a new user](users/post.md) : `POST /v1/users`
-* [Update a user's info](users/userId/put.md) : `PUT /v1/users/:userId`
-* [Delete a user by ID](users/userId/delete.md) : `DELETE /v1/users/:userId`
+* [Update a user's info](users/userId/put.md) : `PUT /v1/users/:id`
+* [Delete a user by ID](users/userId/delete.md) : `DELETE /v1/users/:id`
 
 ### Rooms
 
@@ -31,18 +31,18 @@ Endpoints for viewing and manipulating the Rooms list that the Authenticated Use
 
 * [Get list of rooms](rooms/get.md) : `GET /v1/rooms`
 * [Create a new room](rooms/post.md) : `POST /v1/rooms`
-* [Update a room's info](rooms/roomId/put.md) : `PUT /v1/rooms/:roomId`
-* [Delete a room by ID](rooms/roomId/delete.md) : `DELETE /v1/rooms/:roomId`
+* [Update a room's info](rooms/roomId/put.md) : `PUT /v1/rooms/:id`
+* [Delete a room by ID](rooms/roomId/delete.md) : `DELETE /v1/rooms/:id`
 
 ### Meetings
 
 Endpoints for viewing and manipulating the Meetings that the Authenticated User has permissions to access.
 
 * [Get list of meetings](meetings/get.md) : `GET /v1/meetings`
-* [Get a meeting by ID](meetings/meetingId/get.md) : `GET /v1/meetings/:meetingId`
+* [Get a meeting by ID](meetings/meetingId/get.md) : `GET /v1/meetings/:id`
 * [Create a new meeting](meetings/post.md) : `POST /v1/meetings`
-* [Update a meeting's info](meetings/meetingId/put.md) : `PUT /v1/meetings/:meetingId`
-* [Delete a meeting by ID](meetings/meetingId/delete.md) : `DELETE /v1/meetings/:meetingId`
+* [Update a meeting's info](meetings/meetingId/put.md) : `PUT /v1/meetings/:id`
+* [Delete a meeting by ID](meetings/meetingId/delete.md) : `DELETE /v1/meetings/:id`
 
 ### Agendas
 
