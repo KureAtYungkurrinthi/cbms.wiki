@@ -2,19 +2,21 @@
 
 API documents to facilitate Committee/Board Management System (CBMS) frontend and backend communications.
 
-Where full URLs are provided in responses they will be rendered as if service is running on 'http://api.example.com'.
+Where full URLs are provided in responses they will be rendered as if service is running on 'https://api.example.com'.
 
 ## Endpoints
-
+<!---
 ### Login
 
 This is an open endpoints require no Authentication.
 
-~~* [Login](login.md) : `POST /v1/login`~~ considering using `/v1/auth/login`, `/v1/auth/logout` and `/v1/auth/refresh`, let me play with it first.
+* [Login](auth/login.md) : `POST /v1/auth/login`
+* [Logout](auth/logout.md) : `GET /v1/auth/logout`
+* [Refresh token](auth/refresh.md) : `GET /v1/auth/refresh`
 
 All other endpoints are closed and require a valid Token to be included in the header of the request. A Token can be
 acquired from the Login view above.
-
+--->
 ### Users
 
 Endpoints for viewing and manipulating the Accounts that the Authenticated User has permissions to access.
@@ -24,7 +26,7 @@ Endpoints for viewing and manipulating the Accounts that the Authenticated User 
 * [Create a new user](users/post.md) : `POST /v1/users`
 * [Update a user's info](users/userId/put.md) : `PUT /v1/users/:id`
 * [Delete a user by ID](users/userId/delete.md) : `DELETE /v1/users/:id`
-
+<!---
 ### Rooms
 
 Endpoints for viewing and manipulating the Rooms list that the Authenticated User has permissions to access.
@@ -47,7 +49,7 @@ Endpoints for viewing and manipulating the Meetings that the Authenticated User 
 ### Agendas
 
 TBD Sprint 2
-
+--->
 ## Reference
 
 1. [REST API Documentation Templates](https://github.com/jamescooke/restapidocs)
