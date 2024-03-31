@@ -4,15 +4,26 @@
 
 **Method** : `GET`
 
-**Auth required** : NO
+**Auth required** : YES
+
+**Permissions required** : None
 
 ## Responses
 
-| http code | content-type              | response                               |
-|-----------|---------------------------|----------------------------------------|
-| `200`     | `application/json`        | See below                              |
-| `404`     | `application/json`        | `{"message": "No users found"}`        |
-| `500`     | `application/json`        | `{"message": "Internal Server Error"}` |
+| http code | content-type       | response                                                  |
+|-----------|--------------------|-----------------------------------------------------------|
+| `200`     | `application/json` | See below                                                 |
+| `401`     | `application/json` | `{"message":"Authorization header missing or malformed"}` |
+| `404`     | `application/json` | `{"message":"No users found"}`                            |
+| `500`     | `application/json` | `{"message":"Internal Server Error"}`                     |
+
+## Request example
+
+```shell
+curl --request GET \
+  --url https://api.fbi.com/v1/users \
+  --header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwicm9sZSI6Im1lbWJlciIsImlhdCI6MTcxMTkwMzM4OCwiZXhwIjoxNzExOTA0Mjg4fQ.jeiU4ex7JBT2Jhnn2Tq8rXUWPuEUWath0nG73IyHc8U'
+```
 
 ## Response example
 
@@ -28,38 +39,42 @@
     "id": 1,
     "name": "Zhang San",
     "email": "zhang@sa.gov.au",
-    "role": "admin",
-    "createdAt": "2024-03-28T17:44:25.000Z",
-    "updatedAt": "2024-03-28T17:44:25.000Z"
+    "role": "admin"
   },
   {
     "id": 2,
     "name": "Li Si",
     "email": "li@sa.gov.au",
-    "role": "member",
-    "createdAt": "2024-03-28T17:44:25.000Z",
-    "updatedAt": "2024-03-28T17:44:25.000Z"
+    "role": "member"
   },
   {
     "id": 3,
     "name": "Wang Wu",
     "email": "wang@sa.gov.au",
-    "role": "member",
-    "createdAt": "2024-03-28T17:44:25.000Z",
-    "updatedAt": "2024-03-28T17:44:25.000Z"
+    "role": "member"
   },
   {
     "id": 4,
     "name": "Zhao Liu",
     "email": "zhao@sa.gov.au",
-    "role": "member",
-    "createdAt": "2024-03-28T17:44:25.000Z",
-    "updatedAt": "2024-03-28T17:44:25.000Z"
+    "role": "member"
   }
 ]
 ```
 
 ### Error Response
+
+#### Authorization header missing or malformed
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+  "message": "Authorization header missing or malformed"
+}
+```
 
 #### No Users in database
 
@@ -69,7 +84,7 @@
 
 ```json
 {
-  "message" : "No users found"
+  "message": "No users found"
 }
 ```
 
@@ -81,6 +96,6 @@
 
 ```json
 {
-  "message" : "Internal Server Error"
+  "message": "Internal Server Error"
 }
 ```

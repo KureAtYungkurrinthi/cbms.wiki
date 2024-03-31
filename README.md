@@ -14,10 +14,7 @@ This is an open endpoints require no Authentication.
 * [Refresh token](auth/get.md): `GET /v1/auth`
 * [Logout](auth/delete.md): `DELETE /v1/auth`
 
-All other endpoints are closed and require a valid access token to be included in the header of the request. Access
-Tokens and Refresh Tokens can be acquired from the Login view above. Access Tokens are expired every 15 minutes, and
-Refresh Tokens are expired every day. You can obtain a new Access Token by attaching a valid Refresh Token to the
-Refresh Token view above, or revoke both tokens via the Logout view.
+All other endpoints are closed and require a valid access token to be included in the header of the request. Access Tokens and Refresh Tokens can be acquired from the Login view above. Access Tokens are expired every 15 minutes, and Refresh Tokens are expired every day. You can obtain a new Access Token by attaching a valid Refresh Token to the Refresh Token view above, or revoke both tokens via the Logout view.
 
 ### Users
 

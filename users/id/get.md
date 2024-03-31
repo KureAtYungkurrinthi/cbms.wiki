@@ -4,7 +4,9 @@
 
 **Method** : `GET`
 
-**Auth required** : NO
+**Auth required** : YES
+
+**Permissions required** : None
 
 ## Parameters
 
@@ -14,16 +16,18 @@
 
 ## Responses
 
-| http code | content-type        | response                                                                                                                                             |
-|-----------|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `200`     | `application/json`  | `{"id":1,"name":"Zhang San","email":"zhang@sa.gov.au","role":"admin","createdAt":"2024-03-28T17:44:25.000Z","updatedAt":"2024-03-28T17:44:25.000Z"}` |
-| `404`     | `application/json`  | `{'message': 'User not found'}`                                                                                                                      |
-| `500`     | `application/json`  | `{"message": "Internal Server Error"}`                                                                                                               |
+| http code | content-type        | response                               |
+|-----------|---------------------|----------------------------------------|
+| `200`     | `application/json`  | See below                              |
+| `404`     | `application/json`  | `{'message': 'User not found'}`        |
+| `500`     | `application/json`  | `{"message": "Internal Server Error"}` |
 
 ## Request example
 
 ```shell
-curl --request GET --url https://api.example.com/v1/users/1
+curl --request GET \
+  --url http://localhost:3000/v1/users/1 \
+  --header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzExOTAzOTU3LCJleHAiOjE3MTE5MDQ4NTd9.PXOX0FeTLHkgcEVockcIjQwKZACI8vQs8kPiLRWSJkU'
 ```
 
 ## Response example
@@ -40,8 +44,8 @@ curl --request GET --url https://api.example.com/v1/users/1
   "name": "Zhang San",
   "email": "zhang@sa.gov.au",
   "role": "admin",
-  "createdAt": "2024-03-28T17:44:25.000Z",
-  "updatedAt": "2024-03-28T17:44:25.000Z"
+  "createdAt": "2024-03-29T21:40:08.000Z",
+  "updatedAt": "2024-03-31T16:52:37.000Z"
 }
 ```
 
