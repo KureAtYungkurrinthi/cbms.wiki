@@ -1,8 +1,8 @@
-# ~~CBMS REST API Documentation~~ DEPRECATED, future API References will be on Postman instead
+# ~~CBMS REST API Documentation~~ DEPRECATED, future API References will be on Postman instead: https://cbms-backend.postman.co/workspace/CBMS-Backend-API~6f2d4e63-acab-4f64-8a1f-24e136e16652/overview
 
-API documents to facilitate Committee/Board Management System (CBMS) frontend and backend communications.
+~~API documents to facilitate Committee/Board Management System (CBMS) frontend and backend communications.~~
 
-Where full URLs are provided in responses they will be rendered as if service is running on 'https://api.fbi.com'.
+~~Where full URLs are provided in responses they will be rendered as if service is running on 'https://api.fbi.com'.~~
 
 ## Endpoints
 
